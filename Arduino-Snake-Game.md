@@ -3,7 +3,7 @@
 ## Week 1: Introduction to Arduino and Basics of Programming
 
 ### Day 1: Introduction to Arduino
-- [overview](Overview of Arduino boards, IDE, and how to set them up.)
+- [[Overview of Arduino boards, IDE, and how to set them up.|overview]]
 - Basic understanding of electronics (circuits, LEDs, etc.).
 
 ### Day 2: Basic Arduino Programming Concepts
