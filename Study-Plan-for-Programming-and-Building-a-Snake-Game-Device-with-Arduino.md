@@ -15,7 +15,7 @@
 - Any type of 22 AWG wires that are stranded. [(I use these)](https://www.amazon.com/AWG-Stranded-Wire-Kit-Pre-Tinned/dp/B07T4SYVYG/ref=sr_1_2?sr=8-2)
 - [Heat Shrink Tubing Kit](https://www.amazon.com/900Pcs-Shrink-Tubing-Industrial-Heat-Shrink/dp/B0B1D19LVW/ref=sr_1_4?sr=8-4)
 - [Pin Headers](https://www.amazon.com/Glarks-Connector-Assortment-Stackable-Breakaway/dp/B07CWSXY7P/ref=sr_1_5?sr=8-5)
-- [Light Diffuser Sheet](https://www.amazon.com/Selens-Diffuser-x15-3inch-Diffusion-Photography/dp/B0D2DCM4W2/ref=sr_1_1_sspa?sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1)
+- [Light Diffuser Sheets](https://www.amazon.com/DMiotech-Correction-Transparent-Translucent-Photo，Film/dp/B0BNNSZSVR/ref=sr_1_6?crid=18MRO88FQ9A29&dib=eyJ2IjoiMSJ9.n51vbGPaVLDRO18RZe-cWRmlGp551NRzCim7YyXpe-X2n1L99BSGFKU5e06FMap9l3kt7KGGDqpzADGRyrSdv5GP7pBAzo0bX2CU1z_Rdik4fUiDvAYFU4UBqlSMXu8pNk9EGKvo4EdOz9LE97Grg19P7hJ1twyqc3NtfSN-0XnC_EfoMW33Xtzwr1uMcFOt3xMshq2-GeuGbVcWOAqRob19vPTJr2ZQ4PAYQoLPpmI.YI55RX-HMdx8aTuAewBx0FGUrHk5dWjJzJ4XaIa7UYY&dib_tag=se&keywords=light%2Bdiffuser%2Bsheet&qid=1732601381&sprefix=light%2Bdiffuser%2Bsheet%2Caps%2C134&sr=8-6&th=1)
 
 ## Programming
 
