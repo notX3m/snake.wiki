@@ -30,6 +30,7 @@
 - [How to use the random function](https://www.youtube.com/watch?v=rmQqDoofxSI)
 - [How to use the joystick](https://www.youtube.com/watch?v=B6YEQj4d5WU&t=901s)
 - [How to download Fast LED library](https://github.com/notX3m/snake/wiki/How-to-Download-Fast-LED-library)
+- [How to use a buzzer with tone command](https://www.youtube.com/watch?v=1_LMAgO14z0&t=561s)
 
 ### Here are some fun mini projects to get a better understanding of coding:
 
