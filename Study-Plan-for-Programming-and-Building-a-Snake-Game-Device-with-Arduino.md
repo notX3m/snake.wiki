@@ -7,7 +7,7 @@
 - [One 16 by 16 RGB LED matrix](https://www.amazon.com/WESIRI-WS2812B-Flexible-Individually-Addressable/dp/B07PB2P81N/ref=sr_1_1?crid=F9LY0ZFMM46T&dib=eyJ2IjoiMSJ9.yOtHQPal4rlirjLJAi-dInEC6a0r1q0um9ZcuVkHwbSHe9-pyi9TX1WX1aTNNyRW6yGlfHkXjBBgOALkintkFuN1qWKw3dOnWWpnAeV_9_-gKy2LpFOgo0xEtwXhnObT.IOdZXZDn5rBeYYctu4SCB8EL2UPQj59RuJZLqWgHcXE&dib_tag=se&keywords=16%2Bby%2B16led%2Bmatrix&qid=1729199210&sprefix=16%2Bby%2B16led%2Bmatri%2Caps%2C144&sr=8-1&th=1)
 - [ELEGOO UNO Project Super Starter Kit (Not everything in the kit will be used. I just recommend buying this so after watching my tutorial you will have the experience to make something on your own, also most of the things you will need are in here)](https://www.amazon.com/ELEGOO-Project-Tutorial-Controller-Projects/dp/B01D8KOZF4/ref=sr_1_3?sr=8-3)
 
-### Materials for the Aesthetic Part of the Project
+### Materials Optional to Make the Snake Game Portable
 
 - [One Arduino Nano V3.0.](https://amazon.com/dp/B0DFGR288F/ref=twister_B0DHPDSK5L?_encoding=UTF8&th=1)
 - [One of any type of soldering iron kit as long as it has soldering wire and paste.](https://www.amazon.com/dp/B087767KNW/ref=twister_B0B1ZSZTWH?_encoding=UTF8&th=1)
